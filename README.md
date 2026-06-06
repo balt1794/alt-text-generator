@@ -2,6 +2,8 @@
 
 Generate alt text for images using AI. Ideal for Statamic sites. [Alt Text Generator AI](https://alttextgeneratorai.com).
 
+![Generate Alt Text in the Statamic Control Panel](screenshot.png)
+
 ## Features
 
 - Automatically generates alt text for images using AI.
