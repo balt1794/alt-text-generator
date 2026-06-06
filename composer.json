@@ -1,0 +1,32 @@
+{
+    "name": "balt1794/alt-text-generator",
+    "version": "1.0.0",
+    "description": "Generate alt text for images using AI",
+    "type": "statamic-addon",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "balt1794"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Balt1794\\AltTextGenerator\\": "src"
+        }
+    },
+    "require": {
+        "php": "^8.1",
+        "statamic/cms": "^4.0|^5.0|^6.0"
+    },
+    "extra": {
+        "statamic": {
+            "name": "Alt Text Generator",
+            "description": "Generate alt text for images using AI"
+        },
+        "laravel": {
+            "providers": [
+                "Balt1794\\AltTextGenerator\\ServiceProvider"
+            ]
+        }
+    }
+}

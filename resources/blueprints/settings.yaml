@@ -1,0 +1,58 @@
+tabs:
+  main:
+    display: Settings
+    sections:
+      -
+        display: General
+        instructions: 'Get a free API key from [Alt Text Generator AI](https://alttextgeneratorai.com/dashboard).'
+        fields:
+          -
+            handle: wpkey
+            field:
+              type: text
+              display: API Key
+              instructions: Paste your API key here.
+              validate: required
+          -
+            handle: language
+            field:
+              type: select
+              display: Language
+              default: english
+              options:
+                english: 🇺🇸 English
+                spanish: 🇪🇸 Spanish
+                french: 🇫🇷 French
+                german: 🇩🇪 German
+                italian: 🇮🇹 Italian
+                portuguese: 🇵🇹 Portuguese
+                dutch: 🇳🇱 Dutch
+                russian: 🇷🇺 Russian
+                chinese: 🇨🇳 Chinese
+                japanese: 🇯🇵 Japanese
+                korean: 🇰🇷 Korean
+                arabic: 🇸🇦 Arabic
+                swedish: 🇸🇪 Swedish
+                norwegian: 🇳🇴 Norwegian
+                danish: 🇩🇰 Danish
+                finnish: 🇫🇮 Finnish
+                polish: 🇵🇱 Polish
+                turkish: 🇹🇷 Turkish
+                hindi: 🇮🇳 Hindi
+                bengali: 🇧🇩 Bengali
+                urdu: 🇵🇰 Urdu
+                thai: 🇹🇭 Thai
+                vietnamese: 🇻🇳 Vietnamese
+                indonesian: 🇮🇩 Indonesian
+                malay: 🇲🇾 Malay
+                filipino: 🇵🇭 Filipino
+                greek: 🇬🇷 Greek
+                hebrew: 🇮🇱 Hebrew
+                hungarian: 🇭🇺 Hungarian
+                czech: 🇨🇿 Czech
+                romanian: 🇷🇴 Romanian
+                bulgarian: 🇧🇬 Bulgarian
+                ukrainian: 🇺🇦 Ukrainian
+                croatian: 🇭🇷 Croatian
+                serbian: 🇷🇸 Serbian
+              instructions: Language for the generated alt text.
